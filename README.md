@@ -1,3 +1,59 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# DreamID-V: High-Fidelity Video Face Swap With a Diffusion Transformer
+
+**Research code from Tsinghua University and ByteDance that swaps a face in a video with a diffusion transformer, in 480p and 720p, on top of the Wan 2.1 1.3B components.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=yysvBBZEskM"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the SECourses 1-click installers, files and updates from Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [bytedance/DreamID-V](https://github.com/bytedance/DreamID-V)
+
+DreamID-V is a video face swapping model by researchers from Tsinghua University and ByteDance. It takes a video and a picture of a face and renders the clip with the new identity, in 480p or 720p.
+
+Below are the face and head swap apps that we install and maintain.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=yysvBBZEskM"><img src="https://img.youtube.com/vi/yysvBBZEskM/maxresdefault.jpg" width="100%" alt="Which Henge Studio Fits Your Video? Motion Transfer, Character Swap or Head Swap"></a><br><a href="https://www.youtube.com/watch?v=yysvBBZEskM"><b>Which Henge Studio Fits Your Video? Motion Transfer, Character Swap or Head Swap</b></a><br><a href="https://furkangozukara.com/videos/my-husky-learned-to-dance-with-ai-motion-transfer-from-any-video-in/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=Bd5P7qz5wxU"><img src="https://img.youtube.com/vi/Bd5P7qz5wxU/maxresdefault.jpg" width="100%" alt="MiniMax H3 Now Edits Real Videos: Face Swap, New Backgrounds, Relight and Upscale"></a><br><a href="https://www.youtube.com/watch?v=Bd5P7qz5wxU"><b>MiniMax H3 Now Edits Real Videos: Face Swap, New Backgrounds, Relight and Upscale</b></a><br><a href="https://furkangozukara.com/videos/swap-the-face-background-and-lighting-of-your-own-video-with-ai/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [AI Face Swap App Tutorials: Photos, Videos and Real Time](https://furkangozukara.com/playlists/ai-face-swap-app-tutorials-photos-videos-and-real-time/): Install and use open source AI face swap apps on your PC or a cloud GPU: swap faces in photos and videos, run real-time face swap.
+- [How to Install FaceFusion on Windows, RunPod and Massed Compute (1-Click)](https://furkangozukara.com/guides/facefusion-install-windows-cloud/): FaceFusion install on Windows, RunPod and Massed Compute with 1-click installers, plus requirements, CUDA and cuDNN checks, cloud setup and common error fixes.
+- [Face Swap, Deepfake and Talking Avatar Apps](https://furkangozukara.com/topics/face-swap/): FaceFusion, VisoMaster, Rope, Roop Unleashed, Deep Live Cam, LivePortrait, FantasyTalking and other face and portrait apps with 1-click installers.
+
+## 🧩 Related SECourses apps and posts
+
+- **[VisoMaster Fusion 1-Click Installer: 0-Shot Face Swap & Deep Fake App](https://www.patreon.com/posts/121570322)**: VisoMaster Fusion is a state of the art face swap studio for images, video, webcam and VR180 footage, now with DeepFaceLab DFM model support and TensorRT. ([guide](https://furkangozukara.com/apps/visomaster-fusion-1-click-installer-0-shot-face-swap-deep-fake-app/))
+- **[Henge 1-Click Video Studio: Character Swap, Motion Transfer, Head Swap](https://www.patreon.com/posts/174217342)**: Henge uses MiniMax H3 to swap characters, transfer motion, swap heads and sharpen videos; a 12 second Character Swap took about 4 minutes on an RTX 5090. ([guide](https://furkangozukara.com/apps/henge-1-click-video-studio-character-swap-motion-transfer-head-swap/))
+- **[FaceFusion 3.5 1-Click Installers: DeepFake App for Windows & Cloud](https://www.patreon.com/posts/103765029)**: FaceFusion 3.5.2 deepfake and face swap app with 1-click installers that now use uv, so installs run up to 100x faster on RunPod and faster on Windows. ([guide](https://furkangozukara.com/apps/facefusion-3-5-1-click-installers-deepfake-app-for-windows-cloud/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # DreamID-V: Bridging the Image-to-Video Gap for High-Fidelity Face Swapping via Diffusion Transformer
 
 <p align="center">
